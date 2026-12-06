@@ -1,10 +1,9 @@
 # Tagged Identity
 
-[![License BSD3](https://img.shields.io/badge/license-BSD3-brightgreen.svg)](http://opensource.org/licenses/BSD-3-Clause)
+[![License BSD3](https://img.shields.io/badge/license-BSD3-brightgreen.svg)](https://opensource.org/licenses/BSD-3-Clause)
 [![Hackage](https://img.shields.io/hackage/v/tagged-identity.svg?style=flat)](https://hackage.haskell.org/package/tagged-identity)
-[![Stackage Nightly](http://stackage.org/package/tagged-identity/badge/nightly)](http://stackage.org/nightly/package/tagged-identity)
-[![Stackage LTS](http://stackage.org/package/tagged-identity/badge/lts)](http://stackage.org/lts/package/tagged-identity)
-[![CI](https://github.com/mrkkrp/tagged-identity/actions/workflows/ci.yaml/badge.svg)](https://github.com/mrkkrp/tagged-identity/actions/workflows/ci.yaml)
+[![Stackage Nightly](https://www.stackage.org/package/tagged-identity/badge/nightly)](https://www.stackage.org/nightly/package/tagged-identity)
+[![Stackage LTS](https://www.stackage.org/package/tagged-identity/badge/lts)](https://www.stackage.org/lts/package/tagged-identity)
 
 The library provides a monad transformer that works just like `IdentityT`,
 but can be tagged at the type level. This allows us to work with monad
